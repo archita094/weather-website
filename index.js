@@ -1,7 +1,7 @@
 const weatherForm=document.querySelector(".weatherForm");
 const cityInput=document.querySelector(".cityInput");
 const card=document.querySelector(".card");
-const apikey="21ffc6966311b0b31c68d5f3219303a9";
+const apikey="";
 
 weatherForm.addEventListener("submit", async event =>  {
   event.preventDefault();
@@ -91,4 +91,5 @@ function displayError(message){
     card.textContent="";
     card.style.display="flex";
     card.appendChild(errorDisplay);
+
 }
